@@ -1,0 +1,12 @@
+# Symbol: **Platinum**
+# Ticket: **PLT**
+
+## Encryption algorithm: X11
+## Type: PoW / PoS hybrid
+## Total issue: 300,000,000 coins
+## Reward for the block: coin 1 / block (8% probability of getting 2 coins)
+## PoS: 5% per year (7 confirmations for the award)
+## Masternode: 10% per year
+## Running the master: 10 000 Platinum
+## Block generation: 30-60 seconds (average 32 seconds)
+## Transaction Confirmation: 10 blocks
