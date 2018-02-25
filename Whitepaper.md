@@ -81,3 +81,7 @@ Platinum is a cryptographic currency, focused on full data protection, based on 
 
 **2) Masternode Network**
 
+Full nodes are servers running on a P2P network, that allow peers to use them to receive updates about the events on the network. These nodes require significant amounts of traffic and other resources that carry substantial cost. 
+
+These nodes are very important to the health of the network. They provide clients with the ability to synchronize and quick propagation of messages throughout the network. These nodes will have high availability and provide a required level of service to the network in order to take part in the Masternode Reward Program.
+
