@@ -1,8 +1,8 @@
 ### Crypto currency "Platinum" in our opinion will be of interest as a means for conducting instant transactions, as well as a number of additional features and functions.
 
-Symbol: ### **Platinum**
+Symbol: **Platinum**
 
-Ticket: ### **PLT**
+Ticket: **PLT**
 
 Encryption algorithm: X11
 
