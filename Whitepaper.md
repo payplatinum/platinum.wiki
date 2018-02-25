@@ -1,3 +1,5 @@
+# Crypto currency "Platinum" in our opinion will be of interest as a means for conducting instant transactions, as well as a number of additional features and functions.
+
 ## Symbol: **Platinum**
 ## Ticket: **PLT**
 
@@ -10,3 +12,4 @@
 ### Running the master: 10 000 Platinum
 ### Block generation: 30-60 seconds (average 32 seconds)
 ### Transaction Confirmation: 10 blocks
+
