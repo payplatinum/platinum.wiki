@@ -69,3 +69,13 @@ To use "Platinum" is not required to deploy expensive infrastructure. In the sim
 
 Platinum source codes are open and available to anyone who wants to learn to make sure that the program performs only the declared functions and nothing more. The software is distributed under a free MIT license. The system is much less dependent on the human factor, credibility of the issuer or controlling bodies is replaced by algorithms, mathematics and cryptography.
 Decentralization and open development guarantee that Platinum will not be closed, taken under control, or committed other malicious acts.
+
+
+**1) About blockchain and crypto-currencies**
+
+Bitcoin is a cryptocurrency that has emerged as a popular medium of exchange and is the first digital currency that has attracted a substantial number of users. Since its inception in 2009, Bitcoin has been rapidly growing in mainstream adoption and merchant usage. A main issue with the acceptance of Bitcoin in point-of-sale (POS) situations is the time required to wait for the network to confirm the transaction made is valid, alternatively payment companies have created methods to allow vendors to take zero-confirmation transactions, but these solutions utilize a trusted counterparty to mediate the transaction outside of the protocol.
+
+Bitcoin provides pseudonymous transactions in a public ledger, with a one-to-one relationship between sender and receiver. This provides a permanent record of all transactions that have ever taken place on the network. Bitcoin is widely known in academic circles to provide a low level of privacy, although with this limitation many people still entrust their financial history to it’s blockchain.
+
+Platinum is a cryptographic currency, focused on full data protection, based on the work of Satoshi Nakamoto. In this article, we offer a number of improvements for bitcoins, which leads to decentralized, secure transactions, instant operations and protection against unauthorized access, as well as a secondary peer-to-peer network (P2P), which stimulates the provision of Platinum network services.
+
