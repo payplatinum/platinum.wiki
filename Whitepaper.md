@@ -1,5 +1,6 @@
 ### Crypto currency "Platinum" in our opinion will be of interest as a means for conducting instant transactions, as well as a number of additional features and functions.
 
+![](https://b.radikal.ru/b11/1802/ed/edf580210e46.png)
 
 Symbol: **Platinum**
 
