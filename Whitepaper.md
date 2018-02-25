@@ -24,3 +24,5 @@ Block generation: 30-60 seconds (average 32 seconds)
 
 Transaction Confirmation: 10 blocks
 
+![](https://b.radikal.ru/b07/1802/78/880c46a3e8c0.jpg)
+
