@@ -79,3 +79,5 @@ Bitcoin provides pseudonymous transactions in a public ledger, with a one-to-one
 
 Platinum is a cryptographic currency, focused on full data protection, based on the work of Satoshi Nakamoto. In this article, we offer a number of improvements for bitcoins, which leads to decentralized, secure transactions, instant operations and protection against unauthorized access, as well as a secondary peer-to-peer network (P2P), which stimulates the provision of Platinum network services.
 
+**2) Masternode Network**
+
